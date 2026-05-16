@@ -177,8 +177,8 @@ export default function App() {
           tabBarStyle: {
             backgroundColor: '#0f172a',
             borderTopColor: '#1e293b',
-            height: 80,
-            paddingBottom: 25,
+            height: 85,
+            paddingBottom: 30,
             paddingTop: 10,
           },
           tabBarActiveTintColor: '#22d3ee',

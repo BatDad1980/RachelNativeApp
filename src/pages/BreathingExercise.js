@@ -73,12 +73,14 @@ export default function BreathingExercise() {
 
   const play = () => {
     setIsPlaying(true);
+    isPlayingRef.current = true;
     if (cycles === 0) setCycles(0);
     cycleLoop();
   };
 
   const stop = () => {
     setIsPlaying(false);
+    isPlayingRef.current = false;
     clearInterval(timerRef.current);
     setPhase("Ready");
     setTimer(0);

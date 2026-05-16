@@ -24,40 +24,40 @@ const LOCAL_PEP_TALKS = {
 
 const LOCAL_MUSIC = {
   happy: [
-    { title: "Walking On Sunshine", artist: "Katrina and the Waves", url: "https://open.spotify.com/track/05wIrZURvbyZgBrZwt7gUr" },
-    { title: "Can't Stop the Feeling!", artist: "Justin Timberlake", url: "https://open.spotify.com/track/6JV26asb0YIEfdw06CDm6m" },
-    { title: "Happy", artist: "Pharrell Williams", url: "https://open.spotify.com/track/60nZcImufyMA1w6l6gsc2w" },
-    { title: "Dog Days Are Over", artist: "Florence + The Machine", url: "https://open.spotify.com/track/1YLg462ZCH36jS6g9wM86Y" }
+    { title: "Walking On Sunshine", artist: "Katrina and the Waves", url: "https://open.spotify.com/search/Katrina%20and%20the%20Waves%20Walking%20On%20Sunshine" },
+    { title: "Can't Stop the Feeling!", artist: "Justin Timberlake", url: "https://open.spotify.com/search/Justin%20Timberlake%20Can't%20Stop%20the%20Feeling!" },
+    { title: "Happy", artist: "Pharrell Williams", url: "https://open.spotify.com/search/Pharrell%20Williams%20Happy" },
+    { title: "Dog Days Are Over", artist: "Florence + The Machine", url: "https://open.spotify.com/search/Florence%20%2B%20The%20Machine%20Dog%20Days%20Are%20Over" }
   ],
   sad: [
-    { title: "Someone Like You", artist: "Adele", url: "https://open.spotify.com/track/3gKldDMg9UuVnkYmUvQ5f6" },
-    { title: "Fix You", artist: "Coldplay", url: "https://open.spotify.com/track/7LVHVw6RhM6V3KgcGahXYx" },
-    { title: "driver's license", artist: "Olivia Rodrigo", url: "https://open.spotify.com/track/5wANPMUM2w39666w96yZgH" },
-    { title: "Say Something", artist: "A Great Big World", url: "https://open.spotify.com/track/6VcwwAd6996wSgYpr78Yg8" }
+    { title: "Someone Like You", artist: "Adele", url: "https://open.spotify.com/search/Adele%20Someone%20Like%20You" },
+    { title: "Fix You", artist: "Coldplay", url: "https://open.spotify.com/search/Coldplay%20Fix%20You" },
+    { title: "driver's license", artist: "Olivia Rodrigo", url: "https://open.spotify.com/search/Olivia%20Rodrigo%20driver's%20license" },
+    { title: "Say Something", artist: "A Great Big World", url: "https://open.spotify.com/search/A%20Great%20Big%20World%20Say%20Something" }
   ],
   anxious: [
-    { title: "breathin", artist: "Ariana Grande", url: "https://open.spotify.com/track/4OafepJy2teCjYJbvFE60J" },
-    { title: "In My Blood", artist: "Shawn Mendes", url: "https://open.spotify.com/track/2YgY0786wSgX3Yk3zSg1K9" },
-    { title: "Shake It Out", artist: "Florence + The Machine", url: "https://open.spotify.com/track/30GByv0Gis7m61VvYQk616" },
-    { title: "Safe and Sound", artist: "Capital Cities", url: "https://open.spotify.com/track/6Z8wG6gYv9vM3GgX3gK6m1" }
+    { title: "breathin", artist: "Ariana Grande", url: "https://open.spotify.com/search/Ariana%20Grande%20breathin" },
+    { title: "In My Blood", artist: "Shawn Mendes", url: "https://open.spotify.com/search/Shawn%20Mendes%20In%20My%20Blood" },
+    { title: "Shake It Out", artist: "Florence + The Machine", url: "https://open.spotify.com/search/Florence%20%2B%20The%20Machine%20Shake%20It%20Out" },
+    { title: "Safe and Sound", artist: "Capital Cities", url: "https://open.spotify.com/search/Capital%20Cities%20Safe%20and%20Sound" }
   ],
   stressed: [
-    { title: "Under Pressure", artist: "Queen & David Bowie", url: "https://open.spotify.com/track/57vFmZ1gYv3w1G6gYv8ZgK" },
-    { title: "Unstoppable", artist: "Sia", url: "https://open.spotify.com/track/4661FrUv8vAIBY3Z3M8UaG" },
-    { title: "Don't Stop Me Now", artist: "Queen", url: "https://open.spotify.com/track/57vFmZ1gYv3w1G6gYv8ZgK" },
-    { title: "Fight Song", artist: "Rachel Platten", url: "https://open.spotify.com/track/3796zYw6g1MvYk3zSg1K9o" }
+    { title: "Under Pressure", artist: "Queen & David Bowie", url: "https://open.spotify.com/search/Queen%20David%20Bowie%20Under%20Pressure" },
+    { title: "Unstoppable", artist: "Sia", url: "https://open.spotify.com/search/Sia%20Unstoppable" },
+    { title: "Don't Stop Me Now", artist: "Queen", url: "https://open.spotify.com/search/Queen%20Don't%20Stop%20Me%20Now" },
+    { title: "Fight Song", artist: "Rachel Platten", url: "https://open.spotify.com/search/Rachel%20Platten%20Fight%20Song" }
   ],
   calm: [
-    { title: "Weightless", artist: "Marconi Union", url: "https://open.spotify.com/track/6Z8wG6gYv9vM3GgX3gK6m1" },
-    { title: "Banana Pancakes", artist: "Jack Johnson", url: "https://open.spotify.com/track/4Y6bW8wG6gYv9vM3GgX3gK" },
-    { title: "Sunrise", artist: "Norah Jones", url: "https://open.spotify.com/track/7D4gW6gYv9vM3GgX3gK6m1" },
-    { title: "Holocene", artist: "Bon Iver", url: "https://open.spotify.com/track/4mUvG6gYv9vM3GgX3gK6m1" }
+    { title: "Weightless", artist: "Marconi Union", url: "https://open.spotify.com/search/Marconi%20Union%20Weightless" },
+    { title: "Banana Pancakes", artist: "Jack Johnson", url: "https://open.spotify.com/search/Jack%20Johnson%20Banana%20Pancakes" },
+    { title: "Sunrise", artist: "Norah Jones", url: "https://open.spotify.com/search/Norah%20Jones%20Sunrise" },
+    { title: "Holocene", artist: "Bon Iver", url: "https://open.spotify.com/search/Bon%20Iver%20Holocene" }
   ],
   loved: [
-    { title: "Make You Feel My Love", artist: "Adele", url: "https://open.spotify.com/track/2Z7wG6gYv9vM3GgX3gK6m1" },
-    { title: "Thinking Out Loud", artist: "Ed Sheeran", url: "https://open.spotify.com/track/1AZ5wG6gYv9vM3GgX3gK6m1" },
-    { title: "All of Me", artist: "John Legend", url: "https://open.spotify.com/track/3YqwG6gYv9vM3GgX3gK6m1" },
-    { title: "At Last", artist: "Etta James", url: "https://open.spotify.com/track/4ZwG6gYv9vM3GgX3gK6m1" }
+    { title: "Make You Feel My Love", artist: "Adele", url: "https://open.spotify.com/search/Adele%20Make%20You%20Feel%20My%20Love" },
+    { title: "Thinking Out Loud", artist: "Ed Sheeran", url: "https://open.spotify.com/search/Ed%20Sheeran%20Thinking%20Out%20Loud" },
+    { title: "All of Me", artist: "John Legend", url: "https://open.spotify.com/search/John%20Legend%20All%20of%20Me" },
+    { title: "At Last", artist: "Etta James", url: "https://open.spotify.com/search/Etta%20James%20At%20Last" }
   ]
 };
 
@@ -179,9 +179,18 @@ export default function Dashboard({ navigation }) {
               <Music color="#22d3ee" size={20} />
               <Text style={styles.insightTitle}>Offline Music Picks</Text>
               {LOCAL_MUSIC[selectedMood.id].map((track, i) => (
-                <TouchableOpacity key={i} onPress={() => Linking.openURL(track.url)} style={{ marginVertical: 6 }}>
+                <TouchableOpacity 
+                  key={i} 
+                  onPress={() => {
+                    const query = encodeURIComponent(`${track.artist} ${track.title}`);
+                    Linking.openURL(`spotify:search:${query}`).catch(() => {
+                      Linking.openURL(`https://open.spotify.com/search/${query}`);
+                    });
+                  }} 
+                  style={{ marginVertical: 6 }}
+                >
                   <Text style={styles.insightText}>• {track.title} by {track.artist}</Text>
-                  <Text style={{ color: '#3b82f6', fontSize: 12, marginLeft: 10, marginTop: 2 }}>Tap to open in Spotify</Text>
+                  <Text style={{ color: '#3b82f6', fontSize: 12, marginLeft: 10, marginTop: 2 }}>Tap to search in Spotify</Text>
                 </TouchableOpacity>
               ))}
             </View>

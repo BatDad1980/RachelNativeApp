@@ -52,7 +52,7 @@ export default function SpinWheel() {
        do {
          targetRotation = currentRotation.current + (extraSpins * 360) + (Math.random() * 360);
          normalized = targetRotation % 360;
-         index = Math.floor((360 - normalized + (anglePerSlice / 2)) / anglePerSlice) % options.length;
+         index = Math.round((360 - normalized) / anglePerSlice) % options.length;
        } while (index !== batmanIndex);
     }
     
@@ -67,7 +67,7 @@ export default function SpinWheel() {
       setIsSpinning(false);
       const normalized = targetRotation % 360;
       // Calculate which slice landed under the top pointer
-      const index = Math.floor((360 - normalized + (anglePerSlice / 2)) / anglePerSlice) % options.length;
+      const index = Math.round((360 - normalized) / anglePerSlice) % options.length;
       setResult(options[index]);
     });
   };
@@ -105,10 +105,16 @@ export default function SpinWheel() {
           <Svg width="280" height="280" viewBox="0 0 280 280">
             <G transform="translate(140, 140)">
               {options.map((opt, i) => {
-                const startAngle = i * anglePerSlice;
-                const endAngle = (i + 1) * anglePerSlice;
-                const textAngle = startAngle + (anglePerSlice / 2);
-                const textPos = polarToCartesian(0, 0, 90, textAngle);
+                // Offset by half a slice so the pointer (0 deg) hits the center of slice 0 when rotation is 0
+                const startAngle = (i * anglePerSlice) - (anglePerSlice / 2);
+                const endAngle = ((i + 1) * anglePerSlice) - (anglePerSlice / 2);
+                
+                // Text remains perfectly centered at the mathematical angle
+                const textAngle = i * anglePerSlice;
+                const textPos = polarToCartesian(0, 0, 85, textAngle);
+                
+                // Radial text reading from center outwards
+                const rotation = textAngle - 90;
                 
                 return (
                   <G key={i}>
@@ -122,11 +128,11 @@ export default function SpinWheel() {
                       x={textPos.x}
                       y={textPos.y}
                       fill="#1e293b"
-                      fontSize="14"
+                      fontSize={opt.length > 10 ? "12" : "14"}
                       fontWeight="bold"
                       textAnchor="middle"
                       alignmentBaseline="middle"
-                      transform={`rotate(${textAngle}, ${textPos.x}, ${textPos.y})`}
+                      transform={`rotate(${rotation}, ${textPos.x}, ${textPos.y})`}
                     >
                       {opt}
                     </SvgText>
